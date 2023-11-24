@@ -1,2 +1,3 @@
-Dit is mijn wiki voor mijn custom propery waar ik een card heb gemaakt met een Header, tekst en een button.
-Daarvoor is een styling gemaakt waar ik een root heb gemaakt dat het coderen makkelijker maakt zodat ik niet elke keer het code hoef te herhalen.
+Dit is mijn wiki voor mijn custom properties. Custom properties worden ook wel variabelen of cascading genoemd. Ze zijn ontworpen om specifieke waarden opnieuw te gebruiken, waardoor de code overzichtelijker wordt en herhaling wordt voorkomen wanneer het correct wordt toegepast. Met custom properties ga ik een kaart maken met een kop, tekst en een knop.
+
+Daarvoor is een styling gemaakt waarin ik een root in de CSS heb aangemaakt. De root bevat kleuren, lettertypen, lettergrootte, enzovoort. Als er een element wordt gebruikt met dezelfde grootte of kleur, kan ik dat hergebruiken in de code, wat de custom properties handig maakt voor gebruik.
